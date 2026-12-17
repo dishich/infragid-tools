@@ -1,0 +1,541 @@
+{
+  "profiles": {
+    "2-4": {
+      "value": 3.48,
+      "unit": "₽/час",
+      "checked": "2026-12-14"
+    },
+    "2-8": {
+      "value": 4.94,
+      "unit": "₽/час",
+      "checked": "2026-12-14"
+    },
+    "4-8": {
+      "value": 6.96,
+      "unit": "₽/час",
+      "checked": "2026-12-14"
+    },
+    "4-32": {
+      "value": 15.75,
+      "unit": "₽/час",
+      "checked": "2026-12-14"
+    },
+    "L4": {
+      "value": 69.52,
+      "unit": "₽/час",
+      "checked": "2026-12-14"
+    }
+  },
+  "ip": {
+    "value": 189.57,
+    "unit": "₽/мес",
+    "checked": "2026-12-14"
+  },
+  "disk": {
+    "value": 10.09,
+    "unit": "₽ за ГБ/мес",
+    "checked": "2026-12-14"
+  },
+  "guides": [
+    {
+      "task": "Как сделать свою нейросеть",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM, Москва",
+      "url": "https://infragid.ru/svoya-nejroset/"
+    },
+    {
+      "task": "Облачный сервер с GPU почасово",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM · сетевой SSD",
+      "url": "https://infragid.ru/oblachnyj-gpu-pochasovo/"
+    },
+    {
+      "task": "Аренда H100 и H200 в России — как проверить цену и наличие",
+      "profile": "облачный сервер: RTX PRO 6000 96 ГБ · 16 vCPU · 120 ГБ RAM, пул ru-7a",
+      "url": "https://infragid.ru/arenda-h100/"
+    },
+    {
+      "task": "Какая видеокарта нужна для нейросети",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM (облако, пул ru-7a)",
+      "url": "https://infragid.ru/kakaya-videokarta-dlya-nejroseti/"
+    },
+    {
+      "task": "Выделенный сервер с GPU",
+      "profile": "RTX A2000 6 ГБ · Core i3-14100, 4 ядра · 32 ГБ DDR5 · 2 × 1 ТБ NVMe",
+      "url": "https://infragid.ru/vydelennyj-server-s-gpu/"
+    },
+    {
+      "task": "Сервер для ИИ и нейросети",
+      "profile": "облачный сервер · 1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/server-dlya-nejroseti/"
+    },
+    {
+      "task": "Запустить LLM на своём сервере",
+      "profile": "RTX 4090 24 ГБ · Core i9-14900KS · 128 ГБ · 2 × 2 ТБ NVMe",
+      "url": "https://infragid.ru/svoya-llm-na-servere/"
+    },
+    {
+      "task": "Свой ChatGPT для компании",
+      "profile": "RTX 4090 24 ГБ · Core i9-14900KS · 128 ГБ · 2 × 2 ТБ NVMe",
+      "url": "https://infragid.ru/svoj-chatgpt-dlya-kompanii/"
+    },
+    {
+      "task": "RAG-система",
+      "profile": "PGVector Memory · 2 vCPU · 4 ГБ · 32 ГБ + облачный сервер 4 vCPU / 8 ГБ с bge-m3",
+      "url": "https://infragid.ru/rag-dlya-kompanii/"
+    },
+    {
+      "task": "Сервер для обучения нейросети",
+      "profile": "1 × RTX PRO 6000 96 ГБ · 16 vCPU · 120 ГБ RAM, облако, пул ru-7a",
+      "url": "https://infragid.ru/server-dlya-obucheniya-nejroseti/"
+    },
+    {
+      "task": "Купить сервер для нейросети или арендовать",
+      "profile": "RTX PRO 6000 96 ГБ · Ryzen 9 9950X, 16 ядер · 192 ГБ DDR5 · 2 × 2 ТБ NVMe",
+      "url": "https://infragid.ru/kupit-ili-arendovat-gpu-server/"
+    },
+    {
+      "task": "Stable Diffusion, FLUX и ComfyUI на арендованном GPU",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM (пул ru-7a)",
+      "url": "https://infragid.ru/stable-diffusion-na-servere/"
+    },
+    {
+      "task": "ComfyUI на сервере с видеокартой",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM, пул ru-7a",
+      "url": "https://infragid.ru/comfyui-na-servere/"
+    },
+    {
+      "task": "LM Studio",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM, Москва",
+      "url": "https://infragid.ru/lm-studio-ili-server/"
+    },
+    {
+      "task": "Wan на своём сервере",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM, пул ru-7a",
+      "url": "https://infragid.ru/wan-na-servere/"
+    },
+    {
+      "task": "Чат-бот на нейросети на своём сервере",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ RAM · диск 30 ГБ",
+      "url": "https://infragid.ru/chat-bot-na-nejroseti/"
+    },
+    {
+      "task": "ML-платформа или один GPU-сервер",
+      "profile": "облачный сервер с L4 · 24 ГБ видеопамяти · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/ml-platforma-ili-gpu-server/"
+    },
+    {
+      "task": "gpt-oss на своём сервере",
+      "profile": "Для gpt-oss-120b на команду — облачный сервер с RTX PRO 6000 на 96 ГБ: веса занимают 65 ГБ, остальное уходит под контекст нескольких одновременных запросов. Для gpt-oss-20b хватает L4 на 24 ГБ.",
+      "url": "https://infragid.ru/gpt-oss-na-servere/"
+    },
+    {
+      "task": "Сервер для рендеринга",
+      "profile": "CL81G-NVMe · RTX 4090 24 ГБ · Core i9-14900KS, 24 ядра · 128 ГБ DDR5 · 2 × 2 ТБ NVMe",
+      "url": "https://infragid.ru/server-dlya-rendera/"
+    },
+    {
+      "task": "Ollama сервер",
+      "profile": "L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/ollama-na-servere/"
+    },
+    {
+      "task": "Аренда GPU-сервера в России",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/arenda-gpu-dlya-nejroseti/"
+    },
+    {
+      "task": "DeepSeek локально и на сервере",
+      "profile": "8 × RTX PRO 6000 96 ГБ · 128 vCPU · 960 ГБ RAM",
+      "url": "https://infragid.ru/deepseek-lokalno/"
+    },
+    {
+      "task": "Дообучение LLM на своих данных",
+      "profile": "1 × A100 40 ГБ · 6 vCPU · 87 ГБ RAM",
+      "url": "https://infragid.ru/doobuchenie-llm/"
+    },
+    {
+      "task": "Локальная нейросеть",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM, пул ru-7a (Москва)",
+      "url": "https://infragid.ru/lokalnaya-nejroset-na-servere/"
+    },
+    {
+      "task": "MCP-сервер",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ · диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/mcp-server/"
+    },
+    {
+      "task": "n8n на своём сервере",
+      "profile": "Standard · 2 vCPU · 4 ГБ · SSD 40 ГБ · IPv4",
+      "url": "https://infragid.ru/n8n-na-servere/"
+    },
+    {
+      "task": "Обучение LoRA для картинок и текста на арендованной видеокарте",
+      "profile": "L4 24 ГБ · 8 vCPU · 32 ГБ памяти",
+      "url": "https://infragid.ru/obuchenie-lora/"
+    },
+    {
+      "task": "Open WebUI и Ollama на своём сервере",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM, диск от 100 ГБ",
+      "url": "https://infragid.ru/open-webui-na-servere/"
+    },
+    {
+      "task": "Как запустить Qwen локально",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/qwen-lokalno/"
+    },
+    {
+      "task": "ИИ-агент на своём сервере",
+      "profile": "Standard · 2 vCPU · 4 ГБ · SSD 40 ГБ · IPv4",
+      "url": "https://infragid.ru/server-dlya-ii-agenta/"
+    },
+    {
+      "task": "vLLM на своём GPU-сервере",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM",
+      "url": "https://infragid.ru/vllm-ustanovka/"
+    },
+    {
+      "task": "vLLM, Ollama, llama.cpp или SGLang",
+      "profile": "1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/vllm-vs-ollama/"
+    },
+    {
+      "task": "1С в облаке",
+      "profile": "Для бухгалтерии или небольшой компании на 5–10 человек с типовой конфигурацией ПРОФ или КОРП и без своего админа берите готовое облако 1С: сервер 1С и PostgreSQL ставит, настраивает и резервирует провайдер, а конфигуратор остаётся у вас.",
+      "url": "https://infragid.ru/1c-v-oblake/"
+    },
+    {
+      "task": "1С",
+      "profile": "Доработанная конфигурация ПРОФ или КОРП, 5–50 человек и нет своего админа — берите готовое облако 1С: сервер 1С, PostgreSQL, платформу и резервные копии ведёт провайдер, конфигуратор остаётся у вас. Типовая бухгалтерия на 1–5 человек без доработок — оставайтесь на Фреше.",
+      "url": "https://infragid.ru/1c-fresh-ili-oblako/"
+    },
+    {
+      "task": "Какой сервер нужен для 1С",
+      "profile": "Для своей клиент-серверной 1С берите сервер с высокой частотой ядра и диском NVMe, а не с максимальным числом ядер: в облаке это линейка HighFreq, среди выделенных — серверы на процессорах с высокой частотой.",
+      "url": "https://infragid.ru/kakoj-server-nuzhen-dlya-1c/"
+    },
+    {
+      "task": "Как перенести 1С в облако",
+      "profile": "База ПРОФ или КОРП на 5–10 человек и нет своего админа — переезжайте в готовое облако 1С. Файл .dt загружается из панели, сервер 1С и PostgreSQL обслуживает провайдер, а тестовые дни оплачиваются по часам, а не целым месяцем.",
+      "url": "https://infragid.ru/perenos-1c-v-oblako/"
+    },
+    {
+      "task": "1С",
+      "profile": "Бухгалтерия ПРОФ или КОРП доработана под вас, нужен конфигуратор или свои обмены, а админа нет — берите готовое облако 1С: базу загружаете свою, сервер 1С, PostgreSQL и резервные копии ведёт провайдер. Типовую Бухгалтерию у ИП и в команде до 10 человек дешевле держать во Фреше.",
+      "url": "https://infragid.ru/1c-buhgalteriya-v-oblake/"
+    },
+    {
+      "task": "УНФ, ЗУП, УТ, ERP в облаке",
+      "profile": "Нужна УТ, Документооборот или доработанная УНФ, ЗУП или КА на 5–10 человек — берите готовое облако 1С. Вы загружаете свою конфигурацию из файла .dt, а сервер 1С, PostgreSQL, резервные копии и новые версии платформы ведёт провайдер. Типовые УНФ, ЗУП и Бухгалтерию без доработок на 1–5 человек оставьте во Фреше.",
+      "url": "https://infragid.ru/konfiguracii-1c-v-oblake/"
+    },
+    {
+      "task": "PostgreSQL для 1С",
+      "profile": "PostgreSQL для 1С 17 · Standard 4 vCPU · 16 ГБ · 128 ГБ · одна нода",
+      "url": "https://infragid.ru/postgresql-dlya-1c/"
+    },
+    {
+      "task": "Managed PostgreSQL для 1С",
+      "profile": "PostgreSQL для 1С · Standard 4 vCPU · 16 ГБ · 128 ГБ · приватная подсеть",
+      "url": "https://infragid.ru/managed-postgresql-dlya-1c/"
+    },
+    {
+      "task": "Сервер лицензий 1С",
+      "profile": "Standard 1 vCPU · 2 ГБ · 40 ГБ SSD, Ubuntu 24.04 LTS",
+      "url": "https://infragid.ru/server-licenzij-1c/"
+    },
+    {
+      "task": "MCP-сервер для 1С",
+      "profile": "Standard · 2 vCPU · 4 ГБ · SSD 40 ГБ · IPv4",
+      "url": "https://infragid.ru/mcp-server-dlya-1c/"
+    },
+    {
+      "task": "Ошибка соединения с сервером 1С Предприятия 8.3",
+      "profile": "Если чинить свой сервер 1С некому, а ошибки связи повторяются, вариант без своих портов и служб — готовое облако 1С: инфраструктурой и сервером приложений 1С занимается провайдер, а вы подключаетесь к базе.",
+      "url": "https://infragid.ru/oshibka-soedineniya-s-serverom-1c/"
+    },
+    {
+      "task": "S3 для 1С",
+      "profile": "Если у вас клиент-серверная 1С с лицензией КОРП и в базе десятки или сотни гигабайт вложений — отдельный закрытый бакет стандартного класса рядом с сервером 1С.",
+      "url": "https://infragid.ru/s3-dlya-1c/"
+    },
+    {
+      "task": "Обмен 1С с сайтом на Битриксе",
+      "profile": "HighFreq 4 vCPU · 16 ГБ · 100 ГБ локального NVMe, Rocky Linux 9",
+      "url": "https://infragid.ru/obmen-1c-s-sajtom/"
+    },
+    {
+      "task": "Стоимость облачного сервера для компании",
+      "profile": "Standard 2 vCPU · 4 ГБ · 50 ГБ SSD + PostgreSQL 2 vCPU · 4 ГБ · 32 ГБ",
+      "url": "https://infragid.ru/stoimost-oblaka-dlya-kompanii/"
+    },
+    {
+      "task": "База данных как сервис (DBaaS)",
+      "profile": "PostgreSQL · 2 vCPU · 4 ГБ · 32 ГБ · 2 ноды",
+      "url": "https://infragid.ru/managed-bazy-dannyh/"
+    },
+    {
+      "task": "Частное (приватное) облако для компании",
+      "profile": "приватный хост или сегмент пула в публичном облаке",
+      "url": "https://infragid.ru/chastnoe-oblako-dlya-kompanii/"
+    },
+    {
+      "task": "Резервный дата-центр и DRaaS",
+      "profile": "Компании с 5–10 виртуальными машинами на своём VMware берём DRaaS в облако VMware: копия машин живёт в облаке и обновляется каждые несколько минут, переключение — за минуты.",
+      "url": "https://infragid.ru/rezervnyj-cod-draas/"
+    },
+    {
+      "task": "Облако VMware в аренду",
+      "profile": "Есть своя инфраструктура vSphere и десятки машин, которые не хочется переделывать, — берите облако VMware и переносите репликацией. Если это 3–5 простых машин на Linux, считайте облачный сервер: в нашем сравнении он дешевле и не привязан к стеку VMware.",
+      "url": "https://infragid.ru/oblako-vmware/"
+    },
+    {
+      "task": "Хостинг по 152-ФЗ",
+      "profile": "4 vCPU · 8 ГБ · 50 ГБ SSD + PostgreSQL 2 vCPU / 4 ГБ + S3",
+      "url": "https://infragid.ru/hosting-152-fz/"
+    },
+    {
+      "task": "Managed Kubernetes",
+      "profile": "Команде с несколькими сервисами в продакшене берём отказоустойчивый кластер Managed Kubernetes на облачных нодах: три мастера держит провайдер, ноды масштабируются и восстанавливаются сами.",
+      "url": "https://infragid.ru/managed-kubernetes/"
+    },
+    {
+      "task": "Уровни защищённости ИСПДн",
+      "profile": "Standard 2 vCPU · 4 ГБ, пул в России",
+      "url": "https://infragid.ru/urovni-zashchishchennosti-ispdn/"
+    },
+    {
+      "task": "GitLab Runner на своём сервере",
+      "profile": "Standard 4 vCPU · 8 ГБ · 50 ГБ SSD, Ubuntu 24.04",
+      "url": "https://infragid.ru/gitlab-runner-na-servere/"
+    },
+    {
+      "task": "Персональные данные на зарубежных серверах",
+      "profile": "Standard 2 vCPU · 4 ГБ · 50 ГБ SSD + публичный IP, пул в России",
+      "url": "https://infragid.ru/personalnye-dannye-na-zarubezhnyh-serverah/"
+    },
+    {
+      "task": "Managed PostgreSQL или своя база на VPS",
+      "profile": "4 vCPU · 16 ГБ RAM · 128 ГБ локального NVMe · 1 нода",
+      "url": "https://infragid.ru/managed-postgresql/"
+    },
+    {
+      "task": "Аттестованное облако по ФСТЭК",
+      "profile": "4 vCPU · 8 ГБ (приложение) + 4 vCPU · 32 ГБ (база) + публичная сеть + Secret Net LSP × 2",
+      "url": "https://infragid.ru/attestovannoe-oblako-fstek/"
+    },
+    {
+      "task": "Какой VPS нужен сайту и сколько он стоит",
+      "profile": "Standard · 2 vCPU · 4 ГБ · сетевой SSD 30 ГБ · IPv4",
+      "url": "https://infragid.ru/kakoj-vps-nuzhen-sajtu/"
+    },
+    {
+      "task": "Сайт медленно работает или падает",
+      "profile": "Standard · 2 vCPU · 4 ГБ · сетевой SSD · публичный IPv4",
+      "url": "https://infragid.ru/sajt-medlenno-rabotaet/"
+    },
+    {
+      "task": "Отказоустойчивый сайт",
+      "profile": "2 × Standard 2 vCPU · 4 ГБ + балансировщик «Базовый с резервированием» + PostgreSQL или MySQL, 2 ноды",
+      "url": "https://infragid.ru/otkazoustojchivyj-sajt/"
+    },
+    {
+      "task": "Хостинг для 1С-Битрикс",
+      "profile": "HighFreq 4 vCPU · 16 ГБ · 100 ГБ локального NVMe, Rocky Linux 9",
+      "url": "https://infragid.ru/server-dlya-bitrix/"
+    },
+    {
+      "task": "Сервер для интернет-магазина",
+      "profile": "Standard 4 vCPU · 8 ГБ · 80 ГБ SSD + MySQL 2 vCPU · 4 ГБ · 32 ГБ + S3",
+      "url": "https://infragid.ru/server-dlya-internet-magazina/"
+    },
+    {
+      "task": "Cloudflare не работает в России",
+      "profile": "Standard 2 vCPU · 4 ГБ · 20 ГБ сетевого SSD + публичный IPv4",
+      "url": "https://infragid.ru/cloudflare-medlenno-v-rossii/"
+    },
+    {
+      "task": "Перенос сайта на другой хостинг или VPS",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ · сетевой диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/perenos-sajta-na-vps/"
+    },
+    {
+      "task": "Точка входа в РФ для сайта",
+      "profile": "Shared Line 2 vCPU · 2 ГБ · сетевой SSD 20 ГБ + публичный IPv4",
+      "url": "https://infragid.ru/tochka-vhoda-v-rf-nginx/"
+    },
+    {
+      "task": "S3-хранилище в России",
+      "profile": "бакет холодного класса · 1 ТБ",
+      "url": "https://infragid.ru/s3-hranilishhe-v-rossii/"
+    },
+    {
+      "task": "S3 как сетевой диск",
+      "profile": "Для рабочей папки с файлами, которые открывают и сохраняют целиком (документы, фото, архивы), — rclone mount с локальным кэшем и бакет в стандартном классе. Для переноса и бэкапа каталога — rclone sync без подключения диска.",
+      "url": "https://infragid.ru/s3-kak-disk-rclone/"
+    },
+    {
+      "task": "Сетевой диск, файловое или S3",
+      "profile": "Рабочие данные одного сервера (база, сервис, каталог проекта) — сетевой диск облачного сервера: он переживает сервер, растёт без остановки и переносится. Общие файлы для нескольких серверов — файловое хранилище NFS. Архив, медиатека и копии — S3. Локальный NVMe — только для того, что можно потерять и восстановить.",
+      "url": "https://infragid.ru/setevoj-disk-dlya-servera/"
+    },
+    {
+      "task": "Файловое хранилище в облаке",
+      "profile": "облачный сервер Shared Line 1 vCPU / 1 ГБ + сетевой HDD 1 ТБ + публичный IP",
+      "url": "https://infragid.ru/faylovoe-hranilishhe-v-oblake/"
+    },
+    {
+      "task": "Бесплатное S3-хранилище",
+      "profile": "бакет холодного класса · 100 ГБ",
+      "url": "https://infragid.ru/besplatnoe-s3/"
+    },
+    {
+      "task": "Бэкап сервера в облако",
+      "profile": "Один облачный сервер, нужны дешёвые простые ночные копии и защита от потери площадки: бэкапы сетевого диска в панели плюс restic в бакет другого дата-центра. Veeam Agent или Кибер Бэкап берите, когда нужен образ всего сервера и восстановление «на голое железо» где угодно.",
+      "url": "https://infragid.ru/kak-bekapit-server/"
+    },
+    {
+      "task": "Базы данных и S3",
+      "profile": "Свою базу на сервере — PostgreSQL до 100–200 ГБ или MySQL — копируйте в отдельный бакет холодного класса: дамп каждую ночь и, если нужен откат на минуты, WAL-G с журналом.",
+      "url": "https://infragid.ru/bekap-bazy-v-s3/"
+    },
+    {
+      "task": "Холодное хранение данных и архив в облаке",
+      "profile": "Для архива, который пишут один раз и почти не читают, — отдельный бакет в ледяном классе S3, а данные в нём упакованы в файлы от сотен мегабайт.",
+      "url": "https://infragid.ru/holodnoe-hranenie-dannyh/"
+    },
+    {
+      "task": "Облачное хранилище на своём сервере",
+      "profile": "облачный сервер 2 vCPU / 4 ГБ + базовый SSD 50 ГБ + публичный IP + бакет S3",
+      "url": "https://infragid.ru/nextcloud-na-servere/"
+    },
+    {
+      "task": "Хранилище для бэкапов в S3",
+      "profile": "Для ночных копий одного-двух серверов — отдельный бакет в холодном классе S3 и restic с ключом, который видит только этот бакет.",
+      "url": "https://infragid.ru/s3-dlya-bekapov/"
+    },
+    {
+      "task": "Своё S3 на MinIO или аренда",
+      "profile": "S3 Selectel: стандартный класс для данных приложения, холодный — для бэкапов",
+      "url": "https://infragid.ru/svoe-s3-minio/"
+    },
+    {
+      "task": "Как защитить бэкапы от шифровальщика",
+      "profile": "бакет S3, холодный класс, версионирование + Object Lock, срок удержания 30 дней",
+      "url": "https://infragid.ru/zashhita-bekapov-ot-shifrovalshhikov/"
+    },
+    {
+      "task": "Сервер для игр",
+      "profile": "CS2 · 4 vCPU · 8 ГБ · сетевой SSD 100 ГБ · IPv4",
+      "url": "https://infragid.ru/server-dlya-igr/"
+    },
+    {
+      "task": "Как создать сервер Майнкрафт",
+      "profile": "Standard · 2 vCPU · 8 ГБ · сетевой SSD 20 ГБ · IPv4",
+      "url": "https://infragid.ru/server-minecraft-na-vps/"
+    },
+    {
+      "task": "Сервер Rust",
+      "profile": "HighFreq · 4 vCPU · 16 ГБ · NVMe 50 ГБ · IPv4",
+      "url": "https://infragid.ru/server-rust/"
+    },
+    {
+      "task": "Сервер CS2",
+      "profile": "Standard · 4 vCPU · 8 ГБ · сетевой SSD 100 ГБ · IPv4",
+      "url": "https://infragid.ru/server-cs2/"
+    },
+    {
+      "task": "Сервер Valheim",
+      "profile": "Standard · 4 vCPU · 8 ГБ · сетевой SSD 20 ГБ · IPv4",
+      "url": "https://infragid.ru/server-valheim/"
+    },
+    {
+      "task": "VPS-сервер в России",
+      "profile": "Standard · 2 vCPU · 4 ГБ · 30 ГБ SSD · IPv4",
+      "url": "https://infragid.ru/vps-v-rossii/"
+    },
+    {
+      "task": "Какой VPS-сервер выбрать",
+      "profile": "Standard · 2 vCPU · 4 ГБ · сетевой SSD 30 ГБ · IPv4",
+      "url": "https://infragid.ru/kak-vybrat-vps/"
+    },
+    {
+      "task": "Аренда выделенного сервера",
+      "profile": "Core i9-12900K, 16 ядер · 64 ГБ DDR5 · 2 × 1 ТБ NVMe",
+      "url": "https://infragid.ru/arenda-vydelennogo-servera/"
+    },
+    {
+      "task": "Первый VPS на Ubuntu",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ · диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/nastrojka-vps-ubuntu/"
+    },
+    {
+      "task": "Тарифы VPS в Selectel",
+      "profile": "Shared Line · 1 vCPU (10 %) · 1 ГБ · диск 30 ГБ",
+      "url": "https://infragid.ru/vps-tarify-razbor/"
+    },
+    {
+      "task": "Как подключиться к VPS серверу",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ · диск 30 ГБ",
+      "url": "https://infragid.ru/kak-podklyuchitsya-k-vps/"
+    },
+    {
+      "task": "VPS на Windows",
+      "profile": "Standard · 2 vCPU · 4 ГБ · 40 ГБ SSD · IPv4",
+      "url": "https://infragid.ru/vps-windows/"
+    },
+    {
+      "task": "Бесплатный VPS",
+      "profile": "Shared Line · 1 vCPU (доля 10 %) · 1 ГБ · диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/besplatnyj-vps/"
+    },
+    {
+      "task": "Дешёвый VPS за 300–1 500 ₽ в месяц",
+      "profile": "Shared Line · 1 vCPU (10 %) · 1 ГБ · диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/deshevyj-vps/"
+    },
+    {
+      "task": "Сервер для Telegram-бота",
+      "profile": "Shared Line · 1 vCPU (10 %) · 1 ГБ · диск 30 ГБ · IPv4",
+      "url": "https://infragid.ru/server-dlya-telegram-bota/"
+    },
+    {
+      "task": "Jitsi Meet на своём сервере",
+      "profile": "Standard 4 vCPU · 8 ГБ · SSD 20 ГБ · публичный IP · Ubuntu 24.04",
+      "url": "https://infragid.ru/jitsi-meet-na-servere/"
+    },
+    {
+      "task": "WireGuard",
+      "profile": "Standard 1 vCPU · 1 ГБ · SSD 10 ГБ · прямой публичный IP, Ubuntu 24.04 или 26.04 LTS",
+      "url": "https://infragid.ru/wireguard-dostup-k-serveram/"
+    },
+    {
+      "task": "Корпоративный мессенджер на своём сервере",
+      "profile": "Standard 2 vCPU · 4 ГБ · SSD 30 ГБ · IP · Ubuntu 24.04 + бакет S3",
+      "url": "https://infragid.ru/korporativnyj-messenger-na-servere/"
+    },
+    {
+      "task": "Сервер для видеонаблюдения",
+      "profile": "BL21-NVMe · Xeon W-2255 · 128 ГБ · 2 × 960 ГБ NVMe + 2 × 8 ТБ HDD",
+      "url": "https://infragid.ru/server-dlya-videonablyudeniya/"
+    },
+    {
+      "task": "IP-телефония на своём сервере",
+      "profile": "Standard 2 vCPU · 4 ГБ · SSD 30 ГБ · прямой публичный IP",
+      "url": "https://infragid.ru/asterisk-ip-telefoniya/"
+    },
+    {
+      "task": "Vaultwarden",
+      "profile": "Shared Line 1 vCPU (10 %) · 1 ГБ · диск 30 ГБ · публичный IP · Ubuntu 24.04",
+      "url": "https://infragid.ru/vaultwarden-na-servere/"
+    },
+    {
+      "task": "Свой почтовый сервер для домена",
+      "profile": "Standard 2 vCPU · 8 ГБ · SSD 100 ГБ · публичный плавающий IP",
+      "url": "https://infragid.ru/pochtovyj-server-dlya-domena/"
+    },
+    {
+      "task": "Zabbix",
+      "profile": "HighFreq 4 vCPU · 16 ГБ · SSD 50 ГБ · публичный IP · Ubuntu 24.04",
+      "url": "https://infragid.ru/zabbix-na-servere/"
+    }
+  ]
+}
