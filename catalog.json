@@ -1,5 +1,5 @@
 {
-  "price_version": "ad8e0315d469a593a2b5c6b190b56fe0e5ece0a48853d49354c4d7697c66b910",
+  "price_version": "bdc28949bbfc4880335da257497730d64decc7b09c923f414f3d1598b336555f",
   "gpu": {
     "l4": {
       "name": "L4 24 ГБ",
@@ -8,7 +8,7 @@
       "rate": {
         "value": 69.52,
         "unit": "₽/час",
-        "checked": "2026-12-14",
+        "checked": "2026-12-28",
         "source": "https://selectel.ru/services/cloud/servers/gpu/"
       }
     },
@@ -41,7 +41,7 @@
       "rate": {
         "value": 50.57,
         "unit": "₽/час",
-        "checked": "2026-12-14",
+        "checked": "2026-12-21",
         "source": "https://selectel.ru/services/cloud/servers/gpu/"
       }
     },
@@ -74,7 +74,7 @@
       "rate": {
         "value": 80.05,
         "unit": "₽/час",
-        "checked": "2026-12-14",
+        "checked": "2026-12-28",
         "source": "https://selectel.ru/services/cloud/servers/gpu/"
       }
     },
@@ -107,7 +107,7 @@
       "rate": {
         "value": 146.42,
         "unit": "₽/час",
-        "checked": "2026-12-14",
+        "checked": "2026-12-28",
         "source": "https://selectel.ru/services/cloud/servers/gpu/"
       }
     },
@@ -140,7 +140,7 @@
       "rate": {
         "value": 289.79,
         "unit": "₽/час",
-        "checked": "2026-12-14",
+        "checked": "2026-12-28",
         "source": "https://selectel.ru/services/cloud/servers/gpu/"
       }
     },
@@ -201,7 +201,7 @@
     "L4": {
       "value": 69.52,
       "unit": "₽/час",
-      "checked": "2026-12-14"
+      "checked": "2026-12-28"
     }
   },
   "ip": {
@@ -244,6 +244,11 @@
       "task": "Сервер для ИИ и нейросети",
       "profile": "облачный сервер · 1 × L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
       "url": "https://infragid.ru/server-dlya-nejroseti/"
+    },
+    {
+      "task": "Нейросети в Selectel",
+      "profile": "облачный сервер с L4 24 ГБ · 8 vCPU · 32 ГБ RAM",
+      "url": "https://infragid.ru/ii-v-selectel/"
     },
     {
       "task": "Запустить LLM на своём сервере",
@@ -366,6 +371,11 @@
       "url": "https://infragid.ru/server-dlya-ii-agenta/"
     },
     {
+      "task": "Сколько стоит ответ Qwen для службы поддержки на своём GPU",
+      "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM · диск от 100 ГБ · публичный IP",
+      "url": "https://infragid.ru/vllm-qwen-cena-otveta/"
+    },
+    {
       "task": "vLLM на своём GPU-сервере",
       "profile": "1 × RTX 4090 48 ГБ · 12 vCPU · 64 ГБ RAM",
       "url": "https://infragid.ru/vllm-ustanovka/"
@@ -446,6 +456,11 @@
       "url": "https://infragid.ru/stoimost-oblaka-dlya-kompanii/"
     },
     {
+      "task": "Выделенные серверы Selectel",
+      "profile": "Xeon E-2488, 8 ядер · 128 ГБ DDR5 ECC · 2 × 1,92 ТБ NVMe",
+      "url": "https://infragid.ru/vydelennye-servery-selectel/"
+    },
+    {
       "task": "База данных как сервис (DBaaS)",
       "profile": "PostgreSQL · 2 vCPU · 4 ГБ · 32 ГБ · 2 ноды",
       "url": "https://infragid.ru/managed-bazy-dannyh/"
@@ -511,6 +526,11 @@
       "url": "https://infragid.ru/sajt-medlenno-rabotaet/"
     },
     {
+      "task": "Хостинг сайта в Selectel",
+      "profile": "Для одного сайта на PHP, который вырос с обычного хостинга, — облачный сервер Selectel. Начните с образа LAMP в панели на Standard 2 vCPU / 4 ГБ: веб-сервер, PHP, база и сертификат для домена появятся без командной строки. Совсем маленькому сайту хватит и Shared Line, но систему тогда ставят вручную.",
+      "url": "https://infragid.ru/hosting-sajta-v-selectel/"
+    },
+    {
       "task": "Отказоустойчивый сайт",
       "profile": "2 × Standard 2 vCPU · 4 ГБ + балансировщик «Базовый с резервированием» + PostgreSQL или MySQL, 2 ноды",
       "url": "https://infragid.ru/otkazoustojchivyj-sajt/"
@@ -544,6 +564,11 @@
       "task": "S3-хранилище в России",
       "profile": "бакет холодного класса · 1 ТБ",
       "url": "https://infragid.ru/s3-hranilishhe-v-rossii/"
+    },
+    {
+      "task": "S3 в Selectel",
+      "profile": "объектное хранилище S3, приватный бакет, доступ по ключам сервисного пользователя",
+      "url": "https://infragid.ru/selectel-s3-tarify/"
     },
     {
       "task": "S3 как сетевой диск",
@@ -637,7 +662,7 @@
     },
     {
       "task": "Аренда выделенного сервера",
-      "profile": "Core i9-12900K, 16 ядер · 64 ГБ DDR5 · 2 × 1 ТБ NVMe",
+      "profile": "Xeon E-2488, 8 ядер (16 потоков) · 64 ГБ DDR5 ECC · 2 × 2 ТБ NVMe · порт 10 Гбит/с",
       "url": "https://infragid.ru/arenda-vydelennogo-servera/"
     },
     {
@@ -692,7 +717,7 @@
     },
     {
       "task": "Сервер для видеонаблюдения",
-      "profile": "BL21-NVMe · Xeon W-2255 · 128 ГБ · 2 × 960 ГБ NVMe + 2 × 8 ТБ HDD",
+      "profile": "BL21R-NVMe · Xeon W-2255 · 256 ГБ · 2 × 960 ГБ NVMe + 2 × 8 ТБ HDD",
       "url": "https://infragid.ru/server-dlya-videonablyudeniya/"
     },
     {
